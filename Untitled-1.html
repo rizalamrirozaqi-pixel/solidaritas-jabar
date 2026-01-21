@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clip Mask Gambar dengan Tulisan</title>
+<style>
+  body {
+    background: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  h1 {
+    font-size: 8rem;
+    font-weight: 900;
+    background: url('https://picsum.photos/800/600') center/cover no-repeat;
+    -webkit-background-clip: text;   /* Safari/Chrome */
+    background-clip: text;
+    -webkit-text-fill-color: transparent; /* Bikin teks jadi “lubang” */
+  }
+</style>
+</head>
+<body>
+
+<h1>HELLO</h1>
+
+</body>
+</html>
